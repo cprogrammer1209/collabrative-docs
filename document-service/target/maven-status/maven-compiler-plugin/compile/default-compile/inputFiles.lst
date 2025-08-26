@@ -1,0 +1,14 @@
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/document-service/src/main/java/com/collaborativeeditor/document/entity/Document.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/document-service/src/main/java/com/collaborativeeditor/document/dto/SaveSnapshotRequest.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/document-service/src/main/java/com/collaborativeeditor/document/DocumentServiceApplication.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/document-service/src/main/java/com/collaborativeeditor/document/repository/DocumentSnapshotRepository.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/document-service/src/main/java/com/collaborativeeditor/document/dto/DocumentSnapshotDto.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/document-service/src/main/java/com/collaborativeeditor/document/dto/DocumentContentDto.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/document-service/src/main/java/com/collaborativeeditor/document/service/DocumentService.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/document-service/src/main/java/com/collaborativeeditor/document/config/JpaConfig.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/document-service/src/main/java/com/collaborativeeditor/document/mapper/DocumentMapper.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/document-service/src/main/java/com/collaborativeeditor/document/dto/DocumentMetadataDto.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/document-service/src/main/java/com/collaborativeeditor/document/dto/CreateDocumentRequest.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/document-service/src/main/java/com/collaborativeeditor/document/entity/DocumentSnapshot.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/document-service/src/main/java/com/collaborativeeditor/document/controller/DocumentController.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/document-service/src/main/java/com/collaborativeeditor/document/repository/DocumentRepository.java

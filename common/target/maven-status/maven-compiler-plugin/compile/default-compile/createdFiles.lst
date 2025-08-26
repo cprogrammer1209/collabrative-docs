@@ -1,0 +1,3 @@
+com/collaborativeeditor/common/dto/ApiResponse.class
+com/collaborativeeditor/common/exception/ResourceNotFoundException.class
+com/collaborativeeditor/common/exception/GlobalExceptionHandler.class

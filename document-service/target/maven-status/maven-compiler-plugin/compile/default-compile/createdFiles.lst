@@ -1,0 +1,17 @@
+com/collaborativeeditor/document/repository/DocumentRepository.class
+com/collaborativeeditor/document/service/DocumentService.class
+com/collaborativeeditor/document/controller/DocumentController.class
+com/collaborativeeditor/document/mapper/DocumentMapperImpl.class
+com/collaborativeeditor/document/dto/DocumentSnapshotDto.class
+com/collaborativeeditor/document/repository/DocumentSnapshotRepository.class
+com/collaborativeeditor/document/mapper/DocumentMapper.class
+com/collaborativeeditor/document/dto/CreateDocumentRequest.class
+com/collaborativeeditor/document/entity/DocumentSnapshot.class
+com/collaborativeeditor/document/dto/SaveSnapshotRequest.class
+com/collaborativeeditor/document/DocumentServiceApplication.class
+com/collaborativeeditor/document/dto/DocumentContentDto.class
+com/collaborativeeditor/document/dto/DocumentMetadataDto.class
+com/collaborativeeditor/document/entity/DocumentSnapshot$DocumentSnapshotBuilder.class
+com/collaborativeeditor/document/entity/Document$DocumentBuilder.class
+com/collaborativeeditor/document/config/JpaConfig.class
+com/collaborativeeditor/document/entity/Document.class

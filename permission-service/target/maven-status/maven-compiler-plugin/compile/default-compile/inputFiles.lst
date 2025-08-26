@@ -1,0 +1,14 @@
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/permission-service/src/main/java/com/collaborativeeditor/permission/repository/ShareInvitationRepository.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/permission-service/src/main/java/com/collaborativeeditor/permission/mapper/PermissionMapper.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/permission-service/src/main/java/com/collaborativeeditor/permission/dto/PermissionDto.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/permission-service/src/main/java/com/collaborativeeditor/permission/dto/ShareInvitationDto.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/permission-service/src/main/java/com/collaborativeeditor/permission/controller/ShareController.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/permission-service/src/main/java/com/collaborativeeditor/permission/entity/Permission.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/permission-service/src/main/java/com/collaborativeeditor/permission/repository/PermissionRepository.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/permission-service/src/main/java/com/collaborativeeditor/permission/service/PermissionService.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/permission-service/src/main/java/com/collaborativeeditor/permission/dto/ShareDocumentRequest.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/permission-service/src/main/java/com/collaborativeeditor/permission/PermissionServiceApplication.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/permission-service/src/main/java/com/collaborativeeditor/permission/entity/ShareInvitation.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/permission-service/src/main/java/com/collaborativeeditor/permission/config/JpaConfig.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/permission-service/src/main/java/com/collaborativeeditor/permission/service/ShareInvitationService.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/permission-service/src/main/java/com/collaborativeeditor/permission/dto/AcceptInvitationRequest.java

@@ -1,0 +1,93 @@
+spring:
+  application:
+    name: export-service
+  
+  profiles:
+    active: local
+  
+  datasource:
+    url: jdbc:postgresql://localhost:5433/collaborative_editor
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+  
+  redis:
+    host: localhost
+    port: 6379
+    timeout: 2000ms
+    lettuce:
+      pool:
+        max-active: 8
+        max-idle: 8
+        min-idle: 0
+  
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+    listener:
+      simple:
+        retry:
+          enabled: true
+          max-attempts: 3
+        default-requeue-rejected: false
+
+server:
+  port: 8080
+
+jwt:
+  secret: Y29sbGFib3JhdGl2ZS1lZGl0b3Itand0LXNlY3JldC1rZXktMjAyNQ==
+
+export:
+  output-directory: /tmp/exports
+  base-url: http://localhost:8080/api/exports
+  max-pending-jobs-per-user: 5
+
+logging:
+  level:
+    com.collaborativeeditor: DEBUG
+    org.springframework.amqp: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+
+---
+spring:
+  config:
+    activate:
+      on-profile: docker
+  
+  datasource:
+    url: jdbc:postgresql://postgres:5432/collaborative_editor
+  
+  redis:
+    host: redis
+  
+  rabbitmq:
+    host: rabbitmq
+
+export:
+  output-directory: /app/exports
+  base-url: http://localhost:8085/api/exports
+
+logging:
+  level:
+    com.collaborativeeditor: INFO

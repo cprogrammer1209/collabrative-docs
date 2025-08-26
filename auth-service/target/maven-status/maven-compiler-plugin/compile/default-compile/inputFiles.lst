@@ -1,0 +1,17 @@
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/auth-service/src/main/java/com/collaborativeeditor/auth/AuthServiceApplication.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/auth-service/src/main/java/com/collaborativeeditor/auth/dto/LoginRequest.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/auth-service/src/main/java/com/collaborativeeditor/auth/service/JwtService.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/auth-service/src/main/java/com/collaborativeeditor/auth/entity/User.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/auth-service/src/main/java/com/collaborativeeditor/auth/controller/AuthController.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/auth-service/src/main/java/com/collaborativeeditor/auth/service/AuthService.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/auth-service/src/main/java/com/collaborativeeditor/auth/dto/JwtResponse.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/auth-service/src/main/java/com/collaborativeeditor/auth/security/JwtAuthenticationEntryPoint.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/auth-service/src/main/java/com/collaborativeeditor/auth/dto/UserDto.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/auth-service/src/main/java/com/collaborativeeditor/auth/service/CustomUserDetailsService.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/auth-service/src/main/java/com/collaborativeeditor/auth/repository/UserRepository.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/auth-service/src/main/java/com/collaborativeeditor/auth/config/SecurityConfig.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/auth-service/src/main/java/com/collaborativeeditor/auth/security/JwtAuthenticationFilter.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/auth-service/src/main/java/com/collaborativeeditor/auth/dto/RegisterRequest.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/auth-service/src/main/java/com/collaborativeeditor/auth/config/JpaConfig.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/auth-service/src/main/java/com/collaborativeeditor/auth/service/UserService.java
+/home/yuvaraj/Documents/Windsurf/collaborative-editor/auth-service/src/main/java/com/collaborativeeditor/auth/mapper/UserMapper.java
